@@ -1,0 +1,15 @@
+
+Copyright (c) 2026 ALLTECHSOFT LLC.
+All Rights Reserved.
+
+This software and its associated documentation
+are proprietary to ALLTECHSOFT LLC.
+
+The repository is made publicly available for
+viewing and portfolio demonstration purposes only.
+
+No permission is granted to copy, modify,
+redistribute, sublicense, or commercially use
+this software without prior written permission.
+
+Unauthorized use is prohibited.
