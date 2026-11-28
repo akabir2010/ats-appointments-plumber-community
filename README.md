@@ -38,6 +38,9 @@ Before you begin, ensure you have the following installed:
 - PostgreSQL 12 or higher
 - npm or yarn
 
+
+
+
 ## 🚀 Installation & Setup
 
 ### 1. Clone or Navigate to Project Directory
@@ -50,6 +53,7 @@ cd path\to\ats-plumber-appointment-community
 ### 2. Database Setup
 
 #### Create PostgreSQL Database
+You can use PgAdmin user interface or do commandline like below 
 
 ```powershell
 # Connect to PostgreSQL
@@ -143,6 +147,13 @@ npm start
 ```
 
 Frontend will run on: http://localhost:3000
+
+
+
+
+
+
+
 
 ## 📱 Usage Guide
 
