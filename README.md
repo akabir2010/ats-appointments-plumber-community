@@ -17,6 +17,20 @@ A full-stack web application for managing plumber appointments with real-time av
 - View all upcoming appointments
 - Secure admin authentication
 
+## Screenshots
+
+### Booking and Login
+
+[![Booking and login screen](scr0-booking-login.PNG)](scr0-booking-login.PNG)
+
+### Admin Panel
+
+[![Admin panel screen](scr1-admin.PNG)](scr1-admin.PNG)
+
+### User Booking
+
+[![User booking screen](scr2-user-booking.PNG)](scr2-user-booking.PNG)
+
 ## 🛠️ Tech Stack
 
 ### Backend
